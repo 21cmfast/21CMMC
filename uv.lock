@@ -86,7 +86,7 @@ requires-dist = [
     { name = "h5py", specifier = ">=3.8" },
     { name = "matplotlib", marker = "extra == 'plot'", specifier = ">=3.8" },
     { name = "numpy" },
-    { name = "yabf", git = "https://github.com/21cmfast/yabf?rev=a4746a47e3a63bb4a43dce2268d65aa6c28f32b3" },
+    { name = "yabf", git = "https://github.com/21cmfast/yabf?branch=main" },
 ]
 provides-extras = ["21cmfast", "plot"]
 
@@ -2842,9 +2842,10 @@ wheels = [
 
 [[package]]
 name = "yabf"
-version = "2.1.5.dev120+ga4746a47e"
-source = { git = "https://github.com/21cmfast/yabf?rev=a4746a47e3a63bb4a43dce2268d65aa6c28f32b3#a4746a47e3a63bb4a43dce2268d65aa6c28f32b3" }
+version = "2.1.5.dev160+gb70e795b2"
+source = { git = "https://github.com/21cmfast/yabf?branch=main#b70e795b2fae52b20b0d932ea6581d899538bbfd" }
 dependencies = [
+    { name = "attrs" },
     { name = "click" },
     { name = "emcee" },
     { name = "frozendict" },

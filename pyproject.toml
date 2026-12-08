@@ -70,7 +70,7 @@ dev = [
 
 # The likelihoods of yabf v3 are not released yet: use the branch that adds them.
 [tool.uv.sources]
-yabf = { git = "https://github.com/21cmfast/yabf", rev = "a4746a47e3a63bb4a43dce2268d65aa6c28f32b3" }
+yabf = { git = "https://github.com/21cmfast/yabf", branch = "main" }
 
 [tool.setuptools_scm]
 version_file = "src/py21cmmc/_version.py"
