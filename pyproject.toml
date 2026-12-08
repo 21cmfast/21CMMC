@@ -28,6 +28,7 @@ dependencies = [
     "attrs>=24.1",
     "h5py>=3.8",
     "numpy",
+    "yabf",
 ]
 dynamic = [
     "version",
@@ -56,6 +57,9 @@ tests = [
 docs = [
     "sphinx",
     "furo",
+    "ipykernel",
+    "matplotlib",
+    "myst-nb",
 ]
 dev = [
     {include-group = "tests"},
@@ -63,6 +67,10 @@ dev = [
     "pre-commit",
     "ruff",
 ]
+
+# The likelihoods of yabf v3 are not released yet: use the branch that adds them.
+[tool.uv.sources]
+yabf = { git = "https://github.com/21cmfast/yabf", branch = "main" }
 
 [tool.setuptools_scm]
 version_file = "src/py21cmmc/_version.py"
